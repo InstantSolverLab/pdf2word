@@ -2,7 +2,7 @@
 
 Convert PDF files into editable Microsoft Word documents (**.docx**) right in your browser. Nothing is uploaded: the whole app is a single HTML file that works without an internet connection.
 
-**[▶ Try it online](https://instantsolverlab.github.io/pdf2word/)** · or download `index.html` and open it on your own computer.
+**[▶ Try it online](https://instantsolverlab.github.io/pdf2word/)** · or download `index.html` and open it on your own computer, completely offline.
 
 ---
 
