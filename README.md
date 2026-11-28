@@ -49,7 +49,6 @@ A PDF does not store paragraphs or tables, only positioned characters and graphi
 
 - **Fonts:** fonts embedded in a PDF cannot be copied into a .docx. Word uses the fonts installed on your computer; missing ones are replaced with Arial, Times New Roman or Courier New (this can be turned off).
 - **OCR accuracy** depends on scan quality. OCR cannot detect the typeface or italics, so you choose the font for recognised text. Sideways scans are not rotated automatically. Always proofread OCR pages; the app tells you which pages were recognised.
-- **Tables** are rebuilt as borderless Word tables with the original lines and shading as a picture behind them, so the grid does not move if you add rows.
 - **Older Chinese, Japanese and Korean PDFs** that rely on predefined character maps (CMaps) are not supported.
 - Some converted files open in Word's **Compatibility Mode**. This is deliberate: it keeps justified text breaking at the same places as in the PDF.
 
